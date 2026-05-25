@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+README.md
+docs/
+images/
+.DS_Store
